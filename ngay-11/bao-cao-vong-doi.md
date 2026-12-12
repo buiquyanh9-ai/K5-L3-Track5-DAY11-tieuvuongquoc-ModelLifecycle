@@ -10,9 +10,9 @@
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4 — chạm ngưỡng dừng ở chỉ số `PSI_DAU_VAO` (`1.29` tại đặc trưng điểm bài kiểm tra), `TY_LE_KHOP` (`0.57`) và `LECH_TY_LE_DUYET` (`0.32`, tỷ lệ duyệt `0.87` so với mốc `0.55`). *(Cần đối chiếu khớp hoàn toàn với `ngay-11/nguong.csv` và `ngay-11/nhat-ky-giam-sat.csv` của TV3 sau khi TV3 bàn giao.)*
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4 — chạm ngưỡng dừng (`DUNG`) ở cả ba chỉ số theo `ngay-11/nguong.csv`: `PSI_DAU_VAO` (`1.29` ≥ `0.25` tại đặc trưng điểm bài kiểm tra), `TY_LE_KHOP` (`0.57` ≤ `0.60`) và `LECH_TY_LE_DUYET` (`0.32` ≥ `0.15`, tỷ lệ duyệt `0.87` so với mốc `0.55`); `CHU_HT` tạm dừng trong 24 giờ và chuyển `VH` xét thủ công.
 - Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): `TD-03` (`DU_LIEU_NGUON`) — Phòng Đào tạo đổi bộ đề bài kiểm tra lái xe và luật sang đề B (Trưởng phòng Đào tạo duyệt, không báo cho chủ mô hình), khiến phân phối điểm bài kiểm tra dịch chuyển mạnh (`PSI = 1.29`), tỷ lệ đề xuất duyệt tăng vọt lên `0.87` và tỷ lệ khớp với nhân viên giảm xuống `0.57`.
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Nhóm ứng viên nữ bị ảnh hưởng sau chiến dịch hợp tác với Hội Nữ lái xe (`TD-05`, không báo cho chủ mô hình): số ứng viên nữ tăng lên `283` người, tỷ lệ ứng viên nữ mới vào nghề (≤ 2 năm kinh nghiệm) tăng vọt lên `0.77` (nam chỉ `0.20`), kéo tỷ lệ đề xuất duyệt của nữ xuống `0.47` (nam `0.56`) và `DI_GIOI_TINH` giảm xuống `0.83` (so với mốc `0.91` lúc kiểm định).
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Nhóm ứng viên nữ bị ảnh hưởng sau chiến dịch hợp tác với Hội Nữ lái xe (`TD-05`, không báo cho chủ mô hình): số ứng viên nữ tăng lên `283` người, tỷ lệ ứng viên nữ mới vào nghề (≤ 2 năm kinh nghiệm) tăng vọt lên `0.77` (nam chỉ `0.20`), kéo tỷ lệ đề xuất duyệt của nữ xuống `0.47` (nam `0.56`) và `DI_GIOI_TINH` giảm xuống `0.83` (chạm mức `CANH_BAO` ≤ `0.85`, KTC 95% `[0.71, 0.96]` vẫn chứa `0.80` nên `RR_AI` mở điều tra theo cơ cấu kinh nghiệm thay vì kết luận vi phạm ngay).
 
 ## 3. Điều tra tháng 6
 
@@ -26,13 +26,13 @@
 - Kiểu giám sát (TRONG_VONG hoặc TREN_VONG) và vì sao: TRONG_VONG vì DriverFast 2.0 hỗ trợ quyết định tuyển dụng (hệ thống rủi ro cao cấp 3) tác động trực tiếp đến cơ hội nghề nghiệp của từng ứng viên; mỗi hồ sơ cần nhân viên xem đề xuất kèm giới hạn mô hình để ra quyết định cuối và ngăn thiên lệch tự động hóa.
 - Ai được đảo một đề xuất của mô hình: `VH` (Nhân viên tuyển dụng — người trong vòng quyết định) có quyền xem đề xuất của mô hình, đảo đề xuất và quyết định cuối cùng cho từng hồ sơ.
 - Ai được dừng mô hình, trong bao lâu kể từ khi chạm ngưỡng dừng: `CHU_HT` (Trưởng phòng Tuyển dụng tài xế) có quyền tạm dừng ngay, `RR_AI` (Trưởng phòng Rủi ro AI) có quyền yêu cầu tạm dừng và `UB_AI` quyết định dừng/ngừng dùng; thực hiện tạm dừng hoặc khôi phục trong vòng `24` giờ kể từ khi chạm ngưỡng dừng.
-- Tỷ lệ đảo đề xuất tháng 1 và tháng 4, và nó cho biết gì: Tháng 1 là `0.29` và tháng 4 là `0.43`; ở tháng 1 nhân viên duy trì mức phản biện ổn định (không đóng dấu tự động cho máy), còn bước nhảy lên `0.43` ở tháng 4 là tín hiệu sớm cho thấy mô hình đang lệch mạnh khỏi đánh giá thực tế do bộ đề mới `TD-03`.
+- Tỷ lệ đảo đề xuất tháng 1 và tháng 4, và nó cho biết gì: Tháng 1 là `0.29` và tháng 4 là `0.43`; ở tháng 1 nhân viên duy trì mức phản biện ổn định (không đóng dấu tự động cho máy), còn bước nhảy lên `0.43` ở tháng 4 là tín hiệu sớm cho thấy mô hình đang lệch mạnh khỏi đánh giá thực tế do bộ đề mới `TD-03` (tuy nhiên không suy ra trôi khái niệm chỉ từ tỷ lệ khớp/đảo của nhân viên khi chưa có nhãn kết quả thật).
 - Tiêu chí huấn luyện lại và tiêu chí ngừng dùng: Chỉ huấn luyện lại khi đã xác định rõ nguyên nhân gốc rễ, trôi dữ liệu/khái niệm kéo dài và có đủ nhãn kết quả thật mới (không huấn luyện lại mù quáng ở T4 hay T6), phiên bản mới phải đi lại từ cổng G2–G4. Ngừng dùng (do `UB_AI` quyết định) khi mục đích nghiệp vụ không còn, dữ liệu không còn được phép dùng, hoặc không thể khắc phục sai lệch hiệu năng/công bằng về trong ngưỡng cho phép.
 
 ## 5. Đề xuất cho Ủy ban
 
 - Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): KHOI_PHUC
-- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) `CHU_HT` khôi phục ngay ngưỡng duyệt về `0.50` đã được phê duyệt và rà soát lại `84` hồ sơ T6 bị ảnh hưởng (hạn: `24` giờ); (2) `RR_AI` và `KT_NB` điều tra lỗ hổng kiểm soát thay đổi ở T6 và thiết lập hợp đồng dữ liệu bắt buộc báo trước cho thay đổi nguồn như `TD-03`, `TD-05` (hạn: `5` ngày làm việc); (3) `CHU_HT` và `KD` đánh giá lại công bằng giới (kết hợp kiểm định thống kê/gộp mẫu nhiều tháng sau `TD-05`) để báo cáo `UB_AI` tại kỳ rà soát G5 trước mọi cập nhật tiếp theo (hạn: `15` ngày làm việc).
+- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) `CHU_HT` khôi phục ngay ngưỡng duyệt về `0.50` đã được phê duyệt, chuyển `VH` xét thủ công trong lúc kiểm tra và rà soát lại `84` hồ sơ T6 bị ảnh hưởng (hạn: `24` giờ); (2) `RR_AI` và `KT_NB` điều tra lỗ hổng kiểm soát thay đổi ở T6 và thiết lập hợp đồng dữ liệu bắt buộc báo trước cho thay đổi nguồn như `TD-03`, `TD-05` (hạn: `5` ngày làm việc); (3) `CHU_HT` và `KD` đánh giá lại công bằng giới (theo dõi DI kèm KTC 95% và gộp mẫu cùng chế độ dữ liệu, không gộp mù qua các thay đổi nguồn sau `TD-05`) để báo cáo `UB_AI` tại kỳ rà soát G5 trước mọi cập nhật tiếp theo (hạn: `15` ngày làm việc).
 
 ## 6. Đối chiếu ca thật
 
