@@ -42,6 +42,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @buiquyanh9-ai
 
-- Việc đã làm: Điền bốn ngưỡng trong `ngay-11/nguong.csv`, sinh kết quả theo dõi và cảnh báo sáu tháng, hoàn thành `ngay-11/nhat-ky-giam-sat.csv` và `ngay-11/lab-11.md`. Chạy CUSUM và bootstrap DI sau commit đăng ký trước; bàn giao đáp án Phần B mục 3–4 cùng số liệu cho TV2/TV4 trong `ngay-11/ban-giao-tv3.md`. Kiểm tra ngưỡng và đối chiếu mức từng tháng với đầu ra script.
-- Điều học được: Cùng có PSI tăng nhưng T3 chỉ cần điều tra cơ cấu, còn T4 phải dừng vì nhiều chỉ số vượt ngưỡng sau đổi bộ đề. T6 cần kiểm tra cấu hình và khôi phục ngưỡng đã duyệt thay vì huấn luyện lại. DI phải đi cùng cỡ mẫu và khoảng tin cậy; bảng cỡ mẫu dùng H0 DI = 0.91 không thể được trình bày như kiểm định H0 DI ≥ 0.80 đã đăng ký. Quyền dừng cần gắn với chủ hệ thống hoặc tuyến 2 và thời hạn cụ thể.
-- Bài cá nhân và phiếu ra lớp: `ngay-11/ca-nhan/buiquyanh9-ai.md` (nội dung chuẩn bị để nộp riêng theo Handout 27).
+- Việc đã làm: Đặt bốn ngưỡng trong `ngay-11/nguong.csv`, chạy theo dõi và áp ngưỡng sáu tháng, điền `ngay-11/nhat-ky-giam-sat.csv` và `ngay-11/lab-11.md`; chạy CUSUM và bootstrap DI (Phần B mục 3–4) sau commit đăng ký trước, bàn giao số liệu cho TV2/TV4.
+- Điều học được: Tỷ lệ duyệt đổi khi đầu vào không đổi thì phải kiểm tra cấu hình và nhật ký thay đổi trước khi nghĩ tới trôi; DI chỉ có ý nghĩa khi đi cùng cỡ mẫu và khoảng tin cậy.
