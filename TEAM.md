@@ -2,7 +2,7 @@
 
 - **Tên nhóm** tieuvuongquoc
 - **Lớp** L3 - Track 5
-- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
+- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi** TreDL
 
 ## Thành viên
 
