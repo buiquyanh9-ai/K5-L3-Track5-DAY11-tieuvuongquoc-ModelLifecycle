@@ -13,11 +13,11 @@
 
 ## 1 · PSI dưới H0
 
-- Phân vị 99 của PSI lớn nhất dưới H0: …
-- Các tháng bác bỏ H0 ở α đã đăng ký: …
-- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: …
-- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: …
-- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: …
+- Phân vị 99 của PSI lớn nhất dưới H0: 0.019
+- Các tháng bác bỏ H0 ở α đã đăng ký: T3, T4, T5, T6 (đều có p bootstrap = 0.0005 < 0.01; còn T1 có p = 0.1059 và T2 có p = 0.3018 nên không bác bỏ H0)
+- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Lỏng hơn rất nhiều so với phân phối không vì phân vị 99 của PSI lớn nhất dưới H0 chỉ là 0.019 (lớn nhất trong 2.000 lần bootstrap cũng chỉ 0.029); quy tắc kinh nghiệm 0.10 không gắn với cỡ mẫu hay mức ý nghĩa α nên bỏ qua các dịch chuyển nhỏ nhưng có ý nghĩa thống kê ở n = 800.
+- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Khớp hoàn toàn ở cả 4 đặc trưng (0.017, 0.014, 0.017, 0.012 đều trùng p99 bootstrap). Hệ số đúng là 1/N vì phép bootstrap giữ cố định tập kiểm định gốc (M = 977) và chỉ rút mẫu lại cho tháng vận hành (N = 800); hệ số 1/M + 1/N chỉ áp dụng khi cả hai tập đều được rút mẫu ngẫu nhiên độc lập.
+- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không nghiêm trọng như nhau về mức độ trôi dữ liệu đầu vào: p = 0.0005 chỉ phản ánh bằng chứng bác bỏ H0 bị chặn dưới bởi số lần lặp 1/(2000+1), không đo độ lớn. T4 có PSI lớn nhất = 1.286 ở Điểm bài kiểm tra (do đổi bộ đề TD-03, trôi rất mạnh), trong khi T6 có PSI lớn nhất = 0.173 ở Số năm kinh nghiệm (tương đương T3/T5; sự cố thực sự của T6 là đổi ngưỡng 0.58 không phê duyệt chứ không phải trôi đầu vào tăng nặng).
 
 ## 2 · Đa kiểm định
 

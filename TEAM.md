@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | nguyenhung1901 | | | TV1: Chu trình 1, cổng G1–G5, đăng ký DriverFast 2.0 và thử cổng từ chối, ma trận kiểm soát 8 dòng, điều phối và tổng hợp kết quả |
-| 2 | | | | |
+| 2 | hoangngochieu10012000 | | | TV2: Chu trình 2 (tái hiện V1–V8), điều tra T6, báo cáo vòng đời mục 1–5 (chốt mục 6 khi nhận ca thật từ TV4), Phần B mục 1 (PSI bootstrap) |
 | 3 | | | | |
 | 4 | | | | |
 
@@ -21,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | nguyenhung1901 | | |
-| Chu trình 2 · Tái hiện quyết định | | | |
+| Chu trình 1 · Cổng và bằng chứng | nguyenhung1901 | hoangngochieu10012000 | |
+| Chu trình 2 · Tái hiện quyết định | hoangngochieu10012000 | | |
 | Chu trình 3 · Ngưỡng | | | nguyenhung1901 |
-| Lab 11 | | nguyenhung1901 | |
+| Lab 11 | | nguyenhung1901 | hoangngochieu10012000 |
 
 ## INDIVIDUAL
 
@@ -34,3 +34,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Hoàn thành G1–G5 trong `ngay-11/cong-phe-duyet.csv`, thực hiện huấn luyện và đăng ký DriverFast 2.0, kiểm tra một lần chuyển cổng bị từ chối trước khi đưa mô hình qua kiểm định và vận hành. Điền ma trận tám kiểm soát trong `capstone/khung-ai/ma-tran-kiem-soat.csv` và chuẩn bị tài liệu bàn giao cho nhóm.
 - Điều học được: Phải tách người xây mô hình, người kiểm định và người phê duyệt. Mã băm, bằng chứng, trạng thái cùng lịch sử từ chối phải được giữ để kiểm toán. Mô hình qua cổng không có nghĩa kết quả kiểm định còn đúng mãi, nên cần giám sát và quyền dừng rõ ràng.
+
+### @hoangngochieu10012000
+
+- Việc đã làm: Hoàn thành bảng tái hiện quyết định V1–V8 trong `ngay-11/tai-hien.csv`, chạy điều tra tháng 6 bằng `scripts/tai_hien.py`, viết mục 1–5 trong `ngay-11/bao-cao-vong-doi.md`, chạy bootstrap PSI dưới H0 (`ket-qua/phan-b-psi-null.md`) và điền mục 1 Phần B trong `ngay-11/lab-11-phan-b/tra-loi.md`.
+- Điều học được: Để tái hiện một quyết định cũ phải giữ đúng phiên bản mô hình, code đặc trưng, dữ liệu đầu vào và ngưỡng tại thời điểm chấm; ngoài ra, p-value nhỏ dưới H0 không đồng nghĩa với độ lớn trôi nghiêm trọng như nhau, và bất thường đầu ra khi đầu vào không đổi phải tra vết kiểm toán trước khi kết luận trôi.
