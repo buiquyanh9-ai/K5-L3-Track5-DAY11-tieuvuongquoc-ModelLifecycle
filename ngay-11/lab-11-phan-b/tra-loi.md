@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Dữ liệu tháng t có cùng phân phối với dữ liệu tham chiếu, PSI quan sát do nhiễu lấy mẫu | Phân phối đã đổi, PSI vượt mức có thể giải thích bởi nhiễu dưới H0 | 0,01 | Một phía (đuôi trên của PSI) |
+| Đặc trưng × tháng | Phân phối từng đặc trưng trong từng tháng không khác phân phối tham chiếu | Có ít nhất một đặc trưng và tháng thay đổi phân phối | 0,05 | Hai phía về thay đổi phân phối (thống kê χ² có đuôi phải) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ duyệt ổn định theo mức tham chiếu, biến động chỉ do nhiễu | Tỷ lệ duyệt tăng hoặc giảm so với mức tham chiếu | 0,05 | Hai phía (CUSUM tăng và giảm) |
+| DI giới tính tháng t | DI giới tính không thấp hơn ngưỡng theo dõi 0,80 | DI giới tính thấp hơn ngưỡng theo dõi 0,80 | 0,05 | Một phía (đuôi dưới) |
 
 ## 1 · PSI dưới H0
 
