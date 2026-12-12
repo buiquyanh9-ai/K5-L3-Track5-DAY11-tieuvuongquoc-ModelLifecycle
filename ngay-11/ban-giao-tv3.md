@@ -1,6 +1,6 @@
 # Bàn giao TV3 · Ngưỡng, giám sát và kiểm định tuần tự
 
-Phạm vi theo `Phan_cong_4_nguoi_Day11_ModelLifecycle.md`: hoàn thành ngưỡng, nhật ký, ghi chép Lab và kết quả Phần B mục 3–4. Không chỉnh tờ trả lời Phần B, Charter, ca thật, Phần C hoặc TEAM do thành viên khác quản lý. Các hành động trong nhật ký là phương án xử lý tình huống mô phỏng, không phải bằng chứng đã thực hiện ngoài thực tế.
+Phạm vi theo `Phan_cong_4_nguoi_Day11_ModelLifecycle.md`: hoàn thành ngưỡng, nhật ký, ghi chép Lab và kết quả Phần B mục 3–4. Theo yêu cầu bổ sung, đã điền phân công TV3, mục INDIVIDUAL trong TEAM và chuẩn bị bài cá nhân tại `ngay-11/ca-nhan/buiquyanh9-ai.md`. Không chỉnh tờ trả lời Phần B, Charter, ca thật hoặc Phần C. Các hành động trong nhật ký là phương án xử lý tình huống mô phỏng, không phải bằng chứng đã thực hiện ngoài thực tế.
 
 ## Cho TV2 · Số và mức đã chốt
 
@@ -41,4 +41,4 @@ Nguồn: `ket-qua/phan-b-co-mau.md` (2000 lần bootstrap phân tầng, hạt gi
 - `python scripts/kiem_nguong.py --du`: không còn lỗi hình thức.
 - `python scripts/kiem_vong_doi.py`: chỉ còn 5 lỗi mục 6 ca thật thuộc bàn giao TV4 → TV2; phần nhật ký và ngưỡng không báo lỗi.
 - `python scripts/tai_hien.py --thang T6`: đối chiếu 800 quyết định dùng ngưỡng khác phê duyệt; 84 đề xuất đổi gồm 36 nữ và 48 nam; nhân viên vẫn duyệt 44 hồ sơ. Script trả dấu lỗi để thể hiện sự cố dữ liệu mô phỏng.
-- TV4 ghép mục 3–4 vào tờ trả lời, hoàn thiện phần sở hữu và QA toàn dự án. TV1 cập nhật TEAM theo vai thực tế. TV3 không tự xác nhận vai trình diễn của người khác, không commit/push các thay đổi đang có sẵn trong workspace.
+- TV4 ghép mục 3–4 vào tờ trả lời, hoàn thiện phần sở hữu và QA toàn dự án. TEAM đã bổ sung phần TV3; các vai còn trống cần thành viên thực tế xác nhận. Không commit/push các thay đổi đang có sẵn trong workspace.
