@@ -13,7 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | nguyenhung1901 | | | TV1: Chu trình 1, cổng G1–G5, đăng ký DriverFast 2.0 và thử cổng từ chối, ma trận kiểm soát 8 dòng, điều phối và tổng hợp kết quả |
 | 2 | hoangngochieu10012000 | | | TV2: Chu trình 2 (tái hiện V1–V8), điều tra T6, báo cáo vòng đời mục 1–5 (chốt mục 6 khi nhận ca thật từ TV4), Phần B mục 1 (PSI bootstrap) |
 | 3 | buiquyanh9-ai | | | TV3: Chu trình 3 (bốn ngưỡng); theo dõi và áp ngưỡng sáu tháng; nhật ký giám sát và ghi chép Lab; Phần B mục 3 CUSUM và mục 4 lực kiểm định DI; bàn giao số liệu cho TV2/TV4 |
-| 4 | | | | |
+| 4 | ninhtrinhdev | | | TV4: Phần B mục 2–8 (ghép mục 3–4 từ bàn giao TV3), ghi nhận và phân tích ca thật mục 6, Charter (kế thừa Ngày 10 và bổ sung mục Vòng đời mô hình), Phần C và soát bài |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -44,3 +44,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Đặt bốn ngưỡng trong `ngay-11/nguong.csv`, chạy theo dõi và áp ngưỡng sáu tháng, điền `ngay-11/nhat-ky-giam-sat.csv` và `ngay-11/lab-11.md`; chạy CUSUM và bootstrap DI (Phần B mục 3–4) sau commit đăng ký trước, bàn giao số liệu cho TV2/TV4.
 - Điều học được: Tỷ lệ duyệt đổi khi đầu vào không đổi thì phải kiểm tra cấu hình và nhật ký thay đổi trước khi nghĩ tới trôi; DI chỉ có ý nghĩa khi đi cùng cỡ mẫu và khoảng tin cậy.
+
+### @ninhtrinhdev
+
+- Việc đã làm: Phần B mục 2–8 (ghép mục 3–4 từ bàn giao TV3), ghi nhận và phân tích ca thật mục 6, Charter (kế thừa Ngày 10 và bổ sung mục Vòng đời mô hình), Phần C và soát bài.
+- Điều học được: Một chỉ số vượt ngưỡng chưa đủ để kết luận hệ thống có vấn đề. Cần xem xét số lượng phép kiểm định, cỡ mẫu, khoảng tin cậy và đối chiếu với những thay đổi thực tế trong hệ thống trước khi đưa ra quyết định. Đồng thời, ngưỡng đánh giá cần được xác định trước khi quan sát kết quả để tránh lựa chọn tiêu chí theo hướng có lợi cho kết luận.
