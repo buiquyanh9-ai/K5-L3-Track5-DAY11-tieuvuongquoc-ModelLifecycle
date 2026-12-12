@@ -21,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | nguyenhung1901 | hoangngochieu10012000 | |
-| Chu trình 2 · Tái hiện quyết định | hoangngochieu10012000 | | |
-| Chu trình 3 · Ngưỡng | buiquyanh9-ai | | nguyenhung1901 |
-| Lab 11 | | nguyenhung1901 | hoangngochieu10012000 |
+| Chu trình 1 · Cổng và bằng chứng | nguyenhung1901 | hoangngochieu10012000 | buiquyanh9-ai |
+| Chu trình 2 · Tái hiện quyết định | hoangngochieu10012000 | buiquyanh9-ai | ninhtrinhdev |
+| Chu trình 3 · Ngưỡng | buiquyanh9-ai | ninhtrinhdev | nguyenhung1901 |
+| Lab 11 | ninhtrinhdev | nguyenhung1901 | hoangngochieu10012000 |
 
 ## INDIVIDUAL
 
